@@ -1,0 +1,40 @@
+// All interface text. Car text lives in cars.js, news in news.js.
+export default {
+  brand: 'BlueHour Cars',
+  skip: 'Skip to content',
+  nav: { label: 'Main', showroom: 'Showroom', company: 'Company' },
+  home: { explore: 'Explore', previous: 'Previous car', next: 'Next car', latest: 'Latest' },
+  car: {
+    paint: 'Paint',
+    specs: 'Specifications',
+    sample: 'Sample data. BlueHour Cars is a fictional company and these figures are illustrative.',
+    parts: 'Parts',
+    notFound: 'We could not find that car.',
+    back: 'Back to the showroom',
+    controls: {
+      label: 'Car view',
+      explode: 'Exploded View',
+      reassemble: 'Reassemble',
+      rotate: 'Rotate',
+      pause: 'Pause',
+      resume: 'Resume',
+      reset: 'Reset Camera',
+      sound: 'Sound',
+      on: 'on',
+      off: 'off',
+    },
+    closePart: 'Back to all parts',
+    partsHint: 'Choose a part to see it on the car.',
+    canvas: '3D view of the car. Use the arrow keys to turn it, and plus or minus to zoom.',
+  },
+  company: {
+    title: 'Company',
+    body: [
+      'BlueHour Cars is a fictional car company, named after the short, quiet time just after sunset.',
+      'We begin with one car: the Vesper, a closed electric coupé.',
+    ],
+  },
+  notFound: { title: 'Page not found' },
+  loading: 'Loading the car',
+  noWebgl: 'The 3D view is not available on this device. All information about the car is still here.',
+}
